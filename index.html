@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimalistic Task Matrix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="home_pg" id="head">
+    <div class="top-bar">
+      <h2>To Do Lists</h2>
+      <button id="theme-btn">Theme</button>
+    </div>
+    
+    <p class="quote_class" id="quote"></p>
+    <hr>
+
+    
+    <h3>Shows saved tasks</h3>
+    <div id="task-list"></div>
+
+    <div id="input" class="hidden"> 
+      <h3>Create / Edit</h3>
+      <input type="date" id="input-date" placeholder="Date">
+
+      <input id="input-priority" type="text" list="priority" maxlength="1" placeholder="Priority (A-D)">
+      <datalist id="priority">
+        <option value="A">A</option>
+        <option value="B">B</option>
+        <option value="C">C</option>
+        <option value="D">D</option>
+      </datalist> 
+
+      <input type="text" id="input-desc" placeholder="Enter task">
+
+      <input type="text" id="input-progress" list="progress" placeholder="Progress">
+      <datalist id="progress">
+          <option value="Not started yet"></option>
+          <option value="Just started"></option>
+          <option value="Partially over"></option>
+          <option value="Near to end"></option>
+      </datalist>
+
+      <div class="form-btns">
+        <button id="add-task-btn">Save</button>
+        <button id="close-btn" type="button">Cancel</button>
+      </div>
+    </div>
+
+    
+    <button id="open-input-btn">+</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
